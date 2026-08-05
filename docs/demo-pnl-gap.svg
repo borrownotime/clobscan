@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1116 436" width="1116" height="436" role="img" aria-labelledby="gapt gapd">
+  <title id="gapt">The gap between the profile figure and the rebuilt result</title>
+  <desc id="gapd">For wallet 0x1160696549a6e3e5d9b4a7ccaed0403902307d8a over 58 days and 226,738 fills, the Polymarket profile shows positive 64,212 dollars gross while the book rebuilt from the same fills shows negative 205.94 dollars net. Gross 64,394.79 minus fees 89,784.40 plus rebates 25,183.67 equals negative 205.94. The profile gross and the rebuilt gross agree within 183 dollars, or 0.29 percent.</desc>
+  <rect width="100%" height="100%" rx="8" ry="8" fill="#000000"/>
+  <g font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace">
+  <text x="44" y="50" font-size="17" font-weight="700" fill="#aaaaaa" letter-spacing="1.0">0x1160696549a6e3e5d9b4a7ccaed0403902307d8a</text>
+  <text x="1072" y="50" font-size="17" fill="#666666" text-anchor="end" letter-spacing="1.0">58 DAYS  ·  226,738 FILLS  ·  $3.09M VOLUME</text>
+  <line x1="44" y1="78" x2="1072" y2="78" stroke="#262626" stroke-width="1"/>
+  <line x1="558" y1="104" x2="558" y2="270" stroke="#262626" stroke-width="1"/>
+  <text x="301" y="132" font-size="15" fill="#666666" text-anchor="middle" letter-spacing="2.6">POLYMARKET PROFILE</text>
+  <text x="301" y="216" font-size="72" fill="#00aa00" text-anchor="middle">+$64,212</text>
+  <text x="301" y="258" font-size="16" fill="#666666" text-anchor="middle">gross, before fees and rebates</text>
+  <text x="831" y="132" font-size="15" fill="#666666" text-anchor="middle" letter-spacing="2.6">CLOBSCAN, FROM THE FILLS</text>
+  <text x="831" y="216" font-size="72" fill="#aa0000" text-anchor="middle">-$205.94</text>
+  <text x="831" y="258" font-size="16" fill="#666666" text-anchor="middle">net, after fees and rebates</text>
+  <line x1="44" y1="292" x2="1072" y2="292" stroke="#262626" stroke-width="1"/>
+  <text x="193" y="344" font-size="30" fill="#00aa00" text-anchor="middle">+$64,394.79</text>
+  <text x="193" y="370" font-size="14" fill="#666666" text-anchor="middle" letter-spacing="1.5">gross</text>
+  <text x="431" y="344" font-size="30" fill="#aa0000" text-anchor="middle">-$89,784.40</text>
+  <text x="431" y="370" font-size="14" fill="#666666" text-anchor="middle" letter-spacing="1.5">fees</text>
+  <text x="669" y="344" font-size="30" fill="#00aa00" text-anchor="middle">+$25,183.67</text>
+  <text x="669" y="370" font-size="14" fill="#666666" text-anchor="middle" letter-spacing="1.5">rebates</text>
+  <text x="823" y="344" font-size="30" fill="#666666" text-anchor="middle">=</text>
+  <text x="950" y="344" font-size="30" fill="#aa0000" text-anchor="middle">-$205.94</text>
+  <text x="950" y="370" font-size="14" fill="#666666" text-anchor="middle" letter-spacing="1.5">net</text>
+  <path d="M0.9 6.8 L4.9 10.8 L12.6 1.4" fill="none" stroke="#00aa00" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" transform="translate(291,392)"/>
+  <text x="319" y="406" font-size="15" fill="#666666">profile gross and rebuilt gross agree within $183 — 0.29%</text>
+  </g>
+</svg>

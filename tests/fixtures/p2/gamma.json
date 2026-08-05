@@ -1,0 +1,46 @@
+[
+  {
+    "conditionId": "c-trade",
+    "question": "P2 open market",
+    "slug": "p2-open",
+    "clobTokenIds": "[\"a-yes\",\"a-no\"]",
+    "outcomePrices": "[\"0.5\",\"0.5\"]",
+    "closed": false,
+    "closedTime": "",
+    "umaResolutionStatus": "",
+    "endDate": ""
+  },
+  {
+    "conditionId": "c-set",
+    "question": "P2 resolved complete-set market",
+    "slug": "p2-set",
+    "clobTokenIds": "[\"s-yes\",\"s-no\"]",
+    "outcomePrices": "[\"1\",\"0\"]",
+    "closed": true,
+    "closedTime": "2023-11-14 22:13:24+00",
+    "umaResolutionStatus": "resolved",
+    "endDate": ""
+  },
+  {
+    "conditionId": "c-neg",
+    "question": "P2 NegRisk market",
+    "slug": "p2-neg",
+    "clobTokenIds": "[\"neg-a\",\"neg-b\"]",
+    "outcomePrices": "[\"0.5\",\"0.5\"]",
+    "closed": false,
+    "closedTime": "",
+    "umaResolutionStatus": "",
+    "endDate": ""
+  },
+  {
+    "conditionId": "c-replay",
+    "question": "P2 replay-only market",
+    "slug": "p2-replay",
+    "clobTokenIds": "[\"r-yes\",\"r-no\"]",
+    "outcomePrices": "[\"0.5\",\"0.5\"]",
+    "closed": false,
+    "closedTime": "",
+    "umaResolutionStatus": "",
+    "endDate": ""
+  }
+]

@@ -1,0 +1,55 @@
+[package]
+name = "clobscan"
+version = "0.1.0"
+edition = "2024"
+rust-version = "1.94"
+description = "Fill-based Polymarket wallet P&L after fees and rebates."
+license = "MIT OR Apache-2.0"
+repository = "https://github.com/borrownotime/clobscan"
+keywords = ["polymarket", "pnl", "prediction-markets", "forensics", "quant"]
+categories = ["command-line-utilities", "finance"]
+
+[dependencies]
+anyhow = "1"
+clap = { version = "4", features = ["derive"] }
+csv = "1"
+flate2 = "1"
+reqwest = { version = "0.12", default-features = false, features = [
+    "rustls-tls",
+    "gzip",
+    "json",
+    "http2",
+] }
+serde = { version = "1", features = ["derive"] }
+serde_json = { version = "1", features = ["arbitrary_precision", "raw_value"] }
+thiserror = "2"
+tokio = { version = "1", features = ["rt-multi-thread", "macros", "time"] }
+zip = { version = "8", default-features = false, features = ["deflate"] }
+
+[dev-dependencies]
+# Deterministic paused-clock tests for the pacing layer.
+tokio = { version = "1", features = ["test-util"] }
+proptest = "1"
+
+[profile.release]
+lto = "thin"
+codegen-units = 1
+overflow-checks = true
+
+[lints.rust]
+unsafe_code = "forbid"
+
+[lints.clippy]
+unwrap_used = "deny"
+expect_used = "deny"
+pedantic = { level = "warn", priority = -1 }
+# Documentation-ceremony lints add noise, not safety, at this scale.
+must_use_candidate = "allow"
+missing_errors_doc = "allow"
+missing_panics_doc = "allow"
+doc_markdown = "allow"
+module_name_repetitions = "allow"
+struct_excessive_bools = "allow"
+too_many_lines = "allow"
+# f64 casts exist only in the metrics/display layer, by design (METHODOLOGY.md).
+cast_precision_loss = "allow"

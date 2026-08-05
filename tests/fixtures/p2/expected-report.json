@@ -1,0 +1,225 @@
+{
+  "accounting": {
+    "economic_income": {
+      "evidence": {
+        "as_of": 1700000010,
+        "coverage_reason": "accounting snapshot unavailable; live endpoints are not co-temporal",
+        "method": "reward, rebate, referral and yield rows, separate from trading PnL",
+        "sources": [
+          "data-api /activity"
+        ],
+        "status": "first_party_exact"
+      },
+      "value": "0.125000"
+    },
+    "episode_pnl": {
+      "evidence": {
+        "as_of": 1700000010,
+        "coverage_reason": "ownership-boundary transfer unresolved; cost basis unattributed: conversion-unenriched\u00d71; episode amounts are exact cash deltas; a settled market's boundary instant is modeled from public close metadata, a redemption, or the analysis horizon",
+        "method": "flat-to-flat market cash episodes; not standard realized PnL",
+        "sources": [
+          "data-api /activity",
+          "Gamma / Polygon CTF / CLOB terminal payouts"
+        ],
+        "status": "unavailable"
+      },
+      "value": null
+    },
+    "fees": {
+      "evidence": {
+        "as_of": 1700000010,
+        "coverage_reason": "accounting snapshot unavailable; live endpoints are not co-temporal",
+        "method": "usdcSize minus exact size \u00d7 price fill identity",
+        "sources": [
+          "data-api /activity"
+        ],
+        "status": "first_party_exact"
+      },
+      "value": "0.000000"
+    },
+    "income_by_type": {
+      "REWARD": "0.125000"
+    },
+    "realized_pnl_wac": {
+      "evidence": {
+        "as_of": 1700000010,
+        "coverage_reason": "ownership-boundary transfer unresolved; cost basis unattributed: conversion-unenriched\u00d71",
+        "method": "after-fee fixed-point weighted-average cost; partial disposals release basis immediately",
+        "sources": [
+          "data-api /activity"
+        ],
+        "status": "unavailable"
+      },
+      "value": null
+    },
+    "receivable": {
+      "evidence": {
+        "as_of": 1700000010,
+        "coverage_reason": "accounting snapshot unavailable; live endpoints are not co-temporal",
+        "method": "terminal payout value settled but not yet redeemed",
+        "sources": [
+          "Gamma / Polygon CTF / CLOB terminal payout vector",
+          "data-api /activity"
+        ],
+        "status": "deterministic_derived"
+      },
+      "value": "0.000000"
+    },
+    "resolved_unredeemed_markets": 0,
+    "total_pnl_marked_as_of": {
+      "evidence": {
+        "as_of": 1700000010,
+        "coverage_reason": "ownership-boundary transfer unresolved; cost basis unattributed: conversion-unenriched\u00d71",
+        "method": "realized WAC + marked unrealized + economic income",
+        "sources": [
+          "data-api /activity",
+          "accounting snapshot"
+        ],
+        "status": "unavailable"
+      },
+      "value": null
+    },
+    "unrealized_pnl_marked": {
+      "evidence": {
+        "as_of": 1700000010,
+        "coverage_reason": "ownership-boundary transfer unresolved; cost basis unattributed: conversion-unenriched\u00d71",
+        "method": "ending line marks less remaining WAC basis",
+        "sources": [
+          "accounting snapshot positions.csv",
+          "data-api /activity"
+        ],
+        "status": "unavailable"
+      },
+      "value": null
+    },
+    "wac": {
+      "affected_proceeds": "0.000000",
+      "issue_counts": {
+        "conversion-unenriched": 1
+      },
+      "issue_examples_truncated": false,
+      "issues": [
+        "conversion-unenriched:c-neg:*"
+      ],
+      "remaining_basis": "0.850000"
+    }
+  },
+  "combo": {
+    "activity_rows": 0,
+    "basis_mismatches": 0,
+    "books": 0,
+    "error": null,
+    "evidence": {
+      "as_of": 1700000010,
+      "coverage_reason": null,
+      "method": "separate fixed-point Combo WAC; RFQ trade/lifecycle de-duplication and bidirectional ending reconciliation",
+      "sources": [
+        "data-api /activity isCombo rows",
+        "data-api /v1/activity/combos",
+        "data-api /v1/positions/combos"
+      ],
+      "status": "unavailable"
+    },
+    "fee_mismatches": 0,
+    "lifecycle_counts": {},
+    "position_rows": 0,
+    "quantity_mismatches": 0,
+    "reconciliation_mismatches": 0,
+    "refused": [],
+    "status": "unavailable",
+    "unmatched_replay_books": 0
+  },
+  "equity_curve": [
+    {
+      "cash": "0.609500",
+      "equity": "2.359500",
+      "flow": "0.000000",
+      "receivable": "0.000000",
+      "ts": 1700000010,
+      "value": "1.750000"
+    }
+  ],
+  "onchain_enrichment": {
+    "conversion_failures": [],
+    "conversions": [],
+    "conversions_dropped_by_cap": 0,
+    "conversions_requested": 0,
+    "conversions_restored": 0,
+    "exact_for_conversions": true,
+    "fixed_finality_cutoff_block": null,
+    "receipt_token_condition_mappings": 0,
+    "rpc": null,
+    "transfers": [],
+    "transfers_observed": 0,
+    "transform_refusals": []
+  },
+  "schema": "clobscan.v1",
+  "source_coverage": {
+    "activity_complete": true,
+    "clob_terminal_markets": 0,
+    "conversion_usdc_withheld": "0.000000",
+    "conversions": 1,
+    "ctf_terminal_markets": 0,
+    "events": 12,
+    "fee_anomalies": 0,
+    "index_checkpoints": 0,
+    "index_checkpoints_ahead": 0,
+    "index_checkpoints_short": 0,
+    "index_first_shortfall": null,
+    "index_map_failures": 0,
+    "markets_missing_metadata": 0,
+    "marks_unpriced": 0,
+    "missing_marks": 0,
+    "own_trade_marks": 0,
+    "pending_resolution_markets": 0,
+    "position_mismatches": {
+      "conversion": 1,
+      "dust": 0,
+      "face_gap": "1.500000",
+      "transfer_suspect": 2
+    },
+    "positions_listing_truncated": false,
+    "positions_precision_clips": 0,
+    "positions_value_gap": null,
+    "post_resolution_trades": 0,
+    "precision_clips": 0,
+    "redeem_declared_excess_usdc": "0.000000",
+    "redeem_declared_short_usdc": "0.000000",
+    "redeem_rounding_rows": 0,
+    "redeem_row_mismatches": 0,
+    "redeem_unresolved_rows": 1,
+    "redeem_zero_usdc_rows": 1,
+    "settled_markets": 1,
+    "snapshot_error": "offline fixture",
+    "source_mode": "degraded_live_sources",
+    "tail_race_detected": false,
+    "terminal_lookup_failures": 0,
+    "terminal_source_failures": 0,
+    "terminal_timestamp_fallbacks": 0,
+    "unknown_types": {},
+    "unpageable_seconds": 0,
+    "unsettleable_books": 0,
+    "zero_usdc_lifecycle_rows": 0
+  },
+  "trading": {
+    "active_days": 1,
+    "avg_hold_secs": 2,
+    "episodes_closed": 1,
+    "expectancy": "0.000000",
+    "gross_losses": "0.000000",
+    "gross_wins": "0.000000",
+    "markets": 5,
+    "median_hold_secs": 2,
+    "open_markets": 2,
+    "profit_factor": null,
+    "trades": 4,
+    "volume": "1.350000",
+    "win_rate": 0.0
+  },
+  "window": {
+    "as_of": 1700000010,
+    "first_ts": 1700000000,
+    "generated_at": 1700000010,
+    "last_ts": 1700000008
+  }
+}

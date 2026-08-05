@@ -1,0 +1,5 @@
+[
+  {"asset":"a-yes","conditionId":"c-trade","size":"1.750000","avgPrice":"0.400000","initialValue":"0.700000","currentValue":"0.875000","cashPnl":"0.175000","realizedPnl":"0.000000","curPrice":"0.500000","redeemable":false,"title":"synthetic positive mismatch","outcome":"Yes","outcomeIndex":0,"oppositeAsset":"a-no","endDate":"2030-01-01","negativeRisk":false},
+  {"asset":"r-yes","conditionId":"c-replay","size":"0.750000","avgPrice":"0.250000","initialValue":"0.187500","currentValue":"0.375000","cashPnl":"0.187500","realizedPnl":"0.000000","curPrice":"0.500000","redeemable":false,"title":"synthetic replay-positive mismatch","outcome":"Yes","outcomeIndex":0,"oppositeAsset":"r-no","endDate":"2030-01-01","negativeRisk":false},
+  {"asset":"neg-a","conditionId":"c-neg","size":"1.000000","avgPrice":"0.500000","initialValue":"0.500000","currentValue":"0.500000","cashPnl":"0.000000","realizedPnl":"0.000000","curPrice":"0.500000","redeemable":false,"title":"synthetic conversion mismatch","outcome":"Yes","outcomeIndex":0,"oppositeAsset":"neg-b","endDate":"2030-01-01","negativeRisk":true}
+]

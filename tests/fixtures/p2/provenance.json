@@ -1,0 +1,11 @@
+{
+  "fixture": "clobscan-p2-wire-contract-v1",
+  "captured_at": "2026-08-03T06:48:31Z",
+  "sources": {
+    "activity": "minimal public synthetic rows preserving measured data-api shapes; the repeated TRADE is intentionally byte-identical",
+    "snapshot": "GET https://data-api.polymarket.com/v1/accounting/snapshot?user=0x10ef48324b3ebc06d9137794c70285e8e37a7d7b; source ZIP sha256 871c57f5dc4d559fc52380118f98267f050ed5bd40b53942059f39e54e8728b6",
+    "combo": "GET https://data-api.polymarket.com/v1/activity/combos?user=0xe2315b15280fc49bc6e60eaaeea30c0df64493a5; source response sha256 776f5dbfff8c4e01e9e76c683fcd1d1f0907e40f2be6c4c3d51e943487cf01ed",
+    "negrisk": "Polygon block 91328373, tx 0x4c674d724949d7e5e6c23197b83825c027b14bcdaf70013309cb7c399ce384bf, PositionsConverted log 471; amount 30.430000",
+    "erc1155": "minimal synthetic TransferSingle pair in the measured CTF wire shape; ids and quantities are test-only"
+  }
+}

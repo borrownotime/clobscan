@@ -1,0 +1,30 @@
+# Rust build output
+/target/
+**/*.rs.bk
+
+# Local durable data and runtime state
+/data
+/.cache/
+/reports/
+*.parquet
+*.jsonl
+*.ndjson
+*.zst
+
+# Secrets and local configuration
+.env
+.env.*
+!.env.example
+
+# Editors and operating systems
+.DS_Store
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# Profiling and coverage
+*.profraw
+*.profdata
+/coverage/
+/flamegraph.svg

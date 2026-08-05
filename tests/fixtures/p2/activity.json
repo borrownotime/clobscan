@@ -1,0 +1,12 @@
+[
+  {"timestamp":1700000000,"conditionId":"c-trade","type":"TRADE","size":"1.000000","usdcSize":"0.400000","transactionHash":"0x1111111111111111111111111111111111111111111111111111111111111111","price":"0.400000000000","asset":"a-yes","side":"BUY"},
+  {"timestamp":1700000000,"conditionId":"c-trade","type":"TRADE","size":"1.000000","usdcSize":"0.400000","transactionHash":"0x1111111111111111111111111111111111111111111111111111111111111111","price":"0.400000000000","asset":"a-yes","side":"BUY"},
+  {"timestamp":1700000001,"conditionId":"c-trade","type":"TRADE","size":"0.500000","usdcSize":"0.300000","transactionHash":"0x2222222222222222222222222222222222222222222222222222222222222222","price":"0.600000000000","asset":"a-yes","side":"SELL"},
+  {"timestamp":1700000002,"conditionId":"c-set","type":"SPLIT","size":"2.000000","usdcSize":"2.000000","transactionHash":"0x3333333333333333333333333333333333333333333333333333333333333333","price":"0.000000000000","asset":"","side":""},
+  {"timestamp":1700000003,"conditionId":"c-set","type":"MERGE","size":"1.000000","usdcSize":"1.000000","transactionHash":"0x4444444444444444444444444444444444444444444444444444444444444444","price":"0.000000000000","asset":"","side":""},
+  {"timestamp":1700000004,"conditionId":"c-set","type":"REDEEM","size":"0.000000","usdcSize":"0.000000","transactionHash":"0x5555555555555555555555555555555555555555555555555555555555555555","price":"0.000000000000","asset":"","side":""},
+  {"timestamp":1700000005,"conditionId":"c-legacy","type":"REDEEM","size":"1.234500","usdcSize":"1.234500","transactionHash":"0x6666666666666666666666666666666666666666666666666666666666666666","price":"0.000000000000","asset":"","side":""},
+  {"timestamp":1700000006,"conditionId":"","type":"REWARD","size":"0.000000","usdcSize":"0.125000","transactionHash":"0x7777777777777777777777777777777777777777777777777777777777777777","price":"0.000000000000","asset":"","side":""},
+  {"timestamp":1700000007,"conditionId":"c-neg","type":"CONVERSION","size":"3.000000","usdcSize":"0.000000","transactionHash":"0x8888888888888888888888888888888888888888888888888888888888888888","price":"0.000000000000","asset":"","side":""},
+  {"timestamp":1700000008,"conditionId":"c-replay","type":"TRADE","size":"1.000000","usdcSize":"0.250000","transactionHash":"0x9999999999999999999999999999999999999999999999999999999999999999","price":"0.250000000000","asset":"r-yes","side":"BUY"}
+]

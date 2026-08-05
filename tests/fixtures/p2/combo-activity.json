@@ -1,0 +1,28 @@
+{
+  "activity": [{
+    "id": "0xd0528fc383f52d4cc50e348b543fbba0d89344945bcaa4cb579db40462932f2a-568",
+    "type": "SPLIT",
+    "event_kind": "PositionsSplit",
+    "side": "Split",
+    "module_kind": "Combinatorial",
+    "user_address": "0xe2315b15280fc49bc6e60eaaeea30c0df64493a5",
+    "combo_condition_id": "0x03411e58a7e478f95f2f53bd3113f367950000000000000000000000000000",
+    "combo_position_id": "1471993047507245439026740162821995730570478452244147528704474591493642780672",
+    "module_id": 3,
+    "amount_usdc": "29.274116",
+    "payout_usdc": null,
+    "timestamp": 1785739817,
+    "tx_dttm": "2026-08-03T06:50:17Z",
+    "tx_hash": "0xd0528fc383f52d4cc50e348b543fbba0d89344945bcaa4cb579db40462932f2a",
+    "log_index": 568,
+    "block_number": 91356531,
+    "legs": [
+      {"leg_index":0,"leg_position_id":"1125319023602590568990549120478891671035942288929156347188104884631646502913","leg_condition_id":"0x40f3cfb736c736cc2178ed30cea4e2b84326fb71e59f674a1893f2278684606a","leg_outcome_index":1,"leg_outcome_label":"No","leg_status":"OPEN","leg_resolved_at":null,"leg_current_price":"0.885"},
+      {"leg_index":1,"leg_position_id":"1211913213849774069399019151855901909425351268167042267549727259468167643649","leg_condition_id":"0x22565a3adab4c2ebfa05a041f9e9584dc24521173546bedf01921a4750dbaf89","leg_outcome_index":1,"leg_outcome_label":"No","leg_status":"OPEN","leg_resolved_at":null,"leg_current_price":"0.9575"},
+      {"leg_index":2,"leg_position_id":"1286057599870007720437318536877294173204332421583283027583530443058532319745","leg_condition_id":"0x42760f9552002021e40a289df4365ea16e6bb57320aef9f979c5007b2f4cdbd9","leg_outcome_index":1,"leg_outcome_label":"No","leg_status":"OPEN","leg_resolved_at":null,"leg_current_price":"0.915"},
+      {"leg_index":3,"leg_position_id":"1302539343251324767540607107189297891705598282466562459004166851898690765313","leg_condition_id":"0x8c40d66bc919c5eee25476b86d0acd1436bc32dc01029c368bd44d2777fed302","leg_outcome_index":1,"leg_outcome_label":"No","leg_status":"OPEN","leg_resolved_at":null,"leg_current_price":"0.935"},
+      {"leg_index":4,"leg_position_id":"1352546998590587062657413627032386769362693528071197790255166015638712877569","leg_condition_id":"0x8cac2578717c1870d9bb7b830a6cf3289bcc1893edf5736c908d596748398adf","leg_outcome_index":1,"leg_outcome_label":"No","leg_status":"OPEN","leg_resolved_at":null,"leg_current_price":"0.955"}
+    ]
+  }],
+  "pagination": {"limit":500,"offset":0,"has_more":false,"next_cursor":null}
+}
